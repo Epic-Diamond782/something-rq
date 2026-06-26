@@ -1,6 +1,6 @@
 import xbmc, xbmcgui, urllib.request, zipfile, os
 
-BUILD_URL = "https://github.com/Epic-Diamond782/something-rq/tree/main/plugin.program.something_rq/mybuild.zip"
+BUILD_URL = "https://mega.nz/file/YXUH3JSL#aQs5nG6Uthv4VL73AVQ5DWk0e7CjQNWSl6IQmZbljfE"
 ZIP_PATH = xbmc.translatePath("special://temp/build.zip")
 EXTRACT_PATH = xbmc.translatePath("special://home")
 

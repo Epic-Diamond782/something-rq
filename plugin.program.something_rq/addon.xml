@@ -1,0 +1,16 @@
+<addon id="plugin.program.something_rq"
+       name="Something Rq"
+       version="1.0.0"
+       provider-name="Epic Diamond">
+
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>executable</provides>
+    </extension>
+
+    <extension point="xbmc.addon.metadata">
+        <summary>Installer for Something Rq</summary>
+        <description>Wizard installer</description>
+        <platform>all</platform>
+    </extension>
+
+</addon>
